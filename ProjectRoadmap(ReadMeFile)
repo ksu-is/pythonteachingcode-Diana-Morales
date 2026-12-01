@@ -9,12 +9,12 @@
 ☐ Create summary/description from main brainstorm section
 
 ## Setting Up
-☐ Create files: exercise_planner.py, README.md, project_roadmap.md
+☑ Create files: exercise_planner.py, README.md, project_roadmap.md
 ☐ Input summary/description from main brainstorm section and input it into a comment in the project file
 
 ## Building Code 
-☐ Plan structure (input → logic → output)
-☐ Create/brainstorm workout lists
+☑ Plan structure (input → logic → output)
+☑ Create/brainstorm workout lists
 ☐ Build user info section (collect name, height, goal, muscle group, days)
 ☐ Build goal type section (strength vs cardio logic)
 ☐ Build exercise selection section (pick exercises based on goal + preferences)
